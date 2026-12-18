@@ -1,4 +1,4 @@
-# InternCircle Project 03: E-commerce Sales Trend Analysis
+# E-commerce Sales Trend Analysis
 
 An end-to-end descriptive analysis of simulated 2025 e-commerce orders. Although the learner guide title mentions customer churn, its required work is sales trends, category comparisons, top customers/Pareto share, and business recommendations. **This project does not build a churn prediction model.**
 
